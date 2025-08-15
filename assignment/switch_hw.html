@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Switch Assignment </title>
+    <!-- Bootstraps -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript -->
+    <script src="miniweb(java).js"></script>
+    
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- AOS  -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+     <style>
+     
+       
+        *{
+            font-family:'Quicksand', sans-serif;
+           
+            color: black;
+          
+        }
+        #banner{
+            height: 406px;
+            width:100%;
+            background-image: url("cake\ 2.jpg");
+          
+            background-size: cover;
+            overflow-x: hidden;
+           
+           
+
+           
+        }
+
+    
+
+        #box {
+            
+            background-repeat: none;
+            padding: 30px;
+            border-radius: 10px;
+            margin-left: 50px;
+            max-width: 500px;
+            opacity: 0.7;
+        }
+
+    #text-box h1, #text-box h2, #text-box h4, #text-box p {
+      margin: 0 0 10px;
+    }
+
+    #welcome {
+      background-color: rgb(255, 151, 210);
+      width: 100%;
+      
+      padding: 5px 15px;
+      
+      
+    }
+    @media screen and (min-width: 576px) {
+        #banner{
+            min-width: 100% ;
+            max-height: 100vh;
+        }
+        
+    }
+    #logo{
+        
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+    }
+    .welcome-content {
+         display: flex;
+         align-items: center;
+        gap: 10px; 
+    }
+
+    #welcome h1 {
+         margin: 0;
+        font-size: 2rem; 
+    }
+
+    </style>
+</head>
+<body>
+   
+      
+        <div id="welcome" data-aos="zoom-in-down">
+                <div class="welcome-content">
+                     <img src="browine svg.webp" alt="Brownie Logo" id="logo">
+                     <h1>Welcome</h1>
+                </div>
+       </div>
+        <div class="container-fluid" id="banner" data-aos="zoom-in-up">
+
+            <div class="row">
+                        <div class="col-lg-6 mt-2" id="box" >
+                           <h2>Dessert City</h2> 
+                           <h4>Dessert Time!</h1> <br>
+                           <p>Today <span id="demo"></span>, <span id="demo1"></span>, <span id="demo3"></span></p>
+                           <p>current time : <span id="demo2"></span>:<span id="demo4"></span><span id="demo5"></span></p>
+                           <p class="text-end"><i>Opening hour:   9AM - 7PM</i></p>
+                          
+                        </div>
+                        <div class="col-lg-6">
+                        
+                          <h2 class="text-end"> <b>We make every fresh dessert with passion!</b></h2>
+                        </div>
+                       
+            </div> 
+            
+         </div>
+
+     <script>
+        // day
+        let day = new Date();
+        let showday = "";
+
+        switch(day.getDay()){
+
+            case 0:
+                showday = "Sunday";
+                document.getElementById("box").style.backgroundImage= "linear-gradient(to right, yellow, pink)";
+                break;
+            case 1:
+                showday ="Monday"; 
+                document.getElementById("box").style.backgroundImage= "linear-gradient(to right, gold, blue)";
+                 
+                break;   
+            case 2:
+                showday ="Tuesday";
+                document.getElementById("box").style.backgroundImage= "linear-gradient(to right, lightbrown, pink)"; 
+                break;
+            case 3:
+                showday ="Wednesday"; 
+                document.getElementById("box").style.backgroundImage= "linear-gradient(to right, blue,magenta)";
+                break;
+            case 4:
+                showday ="Thursday";
+                document.getElementById("box").style.backgroundImage= "linear-gradient(to right, pink, blue)";
+                break;  
+                
+            case 5:
+                showday ="Friday"; 
+                document.getElementById("box").style.backgroundImage= "linear-gradient(to right, pink, lightgreen)";
+                break;
+            
+            case 6:
+                showday ="Saturday"
+                 document.getElementById("box").style.backgroundImage= "linear-gradient(to right,#00c6ff, #0072ff)";
+                break;
+        }
+
+        let month = new Date();
+        let showmonth = "";
+        //   month 
+        switch(month.getMonth()){
+
+            case 0:
+                showmonth = "January";
+                break;
+            case 1:
+                showmonth = "February";
+                break;
+            case 2:
+                showmonth = "March";
+                break;
+            case 3:
+                showmonth = "April"
+                break;
+            case 4:
+                showmonth = "May";
+                break;
+            case 5:
+                showmonth = "June";
+                break;
+            case 6:
+                showmonth = "July";
+                break;
+            case 7:
+                showmonth = "August";
+                break;
+            case 8:
+                showmonth = "Spetember";
+                break;
+            case 9:
+                showmonth = "October";
+                break;
+            case 10:
+                showmonth = "November";
+                break;
+            case 11:
+                showmonth = "December";
+                break;
+                                                         
+
+        };
+        
+        //hour
+
+        let hour = new Date ();
+        let hourshow = "";
+        let ampm = "";
+        switch (hour.getHours()){
+             case 0:
+                hourshow = "12";  ampm ="AM";
+                break;
+             case 1:
+                hourshow = "1"; ampm ="AM";
+                break;
+             case 2:
+                hourshow = "2";ampm ="AM";
+                break;  
+            case 3:
+                hourshow= "3";ampm ="AM";
+                break; 
+            case 4:
+                hourshow= "4";ampm ="AM";
+                break; 
+            case 5:
+                hourshow= "5";ampm ="AM";
+                break; 
+            case 6:
+                hourshow="6";ampm ="AM";
+                break; 
+            case 7:
+                hourshow= "7";ampm ="AM";
+                break; 
+            case 8:
+                hourshow="8";ampm ="AM";
+                break;
+            case 9:
+                hourshow="9";ampm ="AM";
+                break; 
+            case 10:
+                hourshow= "10";ampm ="AM";
+                break; 
+            case 11:
+                hourshow= "11";ampm ="AM";
+                break; 
+            case 12:
+                hourshow="12";  ampm ="PM";
+                break; 
+            case 13:
+                hourshow="1"; ampm ="PM";
+                break; 
+             case 14:
+                hourshow="2"; ampm ="PM";
+                break; 
+             case 15:
+                hourshow ="3"; ampm ="PM";
+                break; 
+             case 16:
+                hourshow ="4"; ampm ="PM";
+                break; 
+             case 17:
+                hourshow = "5"; ampm ="PM";
+                break; 
+             case 18:
+                hourshow = "6";  ampm ="PM";
+                break; 
+             case 19:
+                hourshow = "7"; ampm ="PM";
+                break; 
+             case 20:
+                hourshow = "8"; ampm ="PM";
+                break; 
+             case 21:
+                hourshow = "9"; ampm ="PM";
+                break;
+             case 22:
+                hourshow = "10"; ampm ="PM";
+                break; 
+             case 23:
+                hourshow = "11"; ampm ="PM";
+                break;                          
+                
+                
+
+        };
+        // year
+
+        let year = new Date();
+        let yearshow = "";
+
+        switch(year.getFullYear()){
+            case 2023:
+                yearshow = "2023"
+                break;
+            case 2024:
+                yearshow = "2024"
+                break;
+            case 2025:
+                yearshow = "2025"
+                break;       
+
+
+        }
+        // minutes
+        let min = new Date();
+        let showMin = "";
+
+        switch(min.getMinutes()){
+              case 0: showMin = "00"; break;
+              case 1: showMin = "01"; break;
+             case 2: showMin = "02"; break;
+             case 3: showMin = "03"; break;
+              case 4: showMin ="04"; break;
+              case 5: showMin = "05"; break;
+              case 6: showMin = "06"; break;
+              case 7: showMin = "07"; break;
+              case 8: showMin = "08"; break;
+              case 9: showMin = "09"; break;
+             case 10: showMin = "10"; break;
+             case 12: showMin = "12"; break;
+             case 13: showMin = "13"; break;
+              case 14: showMin = "14"; break;
+             case 15: showMin = "15"; break;
+             case 16: showMin = "16"; break;
+             case 17: showMin = "17"; break;
+             case 18: showMin = "18"; break;
+             case 19: showMin = "19"; break;
+             case 20: showMin = "20"; break;
+             case 21: showMin = "21"; break;
+             case 22: showMin = "22"; break;
+             case 23: showMin = "23"; break;
+             case 24: showMin = "24"; break;
+             case 25: showMin = "25"; break;
+             case 26: showMin = "26"; break;
+             case 27: showMin = "27"; break;
+             case 28: showMin = "28"; break;
+             case 29: showMin = "29"; break;
+             case 30: showMin = "30"; break;
+             case 31: showMin = "31"; break;
+             case 32: showMin = "32"; break;
+             case 33: showMin = "33"; break;
+             case 34: showMin = "34"; break;
+             case 35: showMin = "35"; break;
+             case 36: showMin = "36"; break;
+             case 37: showMin = "37"; break;
+             case 38: showMin = "38"; break;
+             case 39: showMin = "39"; break;
+             case 40: showMin = "40"; break;
+             case 41: showMin = "41"; break;
+             case 42: showMin = "42"; break;
+             case 43: showMin = "43"; break;
+             case 44: showMin = "44"; break;
+             case 45: showMin = "45"; break;
+             case 46: showMin = "46"; break;
+             case 47: showMin = "47"; break;
+             case 48: showMin = "48"; break;
+             case 49: showMin = "49"; break;
+             case 50: showMin = "50"; break;
+             case 51: showMin = "51"; break;
+             case 52: showMin = "52"; break;
+             case 53: showMin = "53"; break;
+             case 54: showMin = "54"; break;
+             case 56: showMin = "56"; break;
+             case 57: showMin = "57"; break;
+             case 58: showMin = "58"; break;
+             case 59: showMin = "59"; break;
+             case 55: showMin = "55"; break;
+        }
+
+         document.getElementById("demo3").innerHTML = yearshow;
+         document.getElementById("demo2").innerHTML = hourshow;
+         document.getElementById("demo").innerHTML = showday;
+         document.getElementById("demo1").innerHTML = showmonth;
+         document.getElementById("demo4").innerHTML = showMin;
+         document.getElementById("demo5").innerHTML = ampm;
+
+        //aos 
+
+         AOS.init();
+    </script>
+</body>
+
+
+</body>
+</html>
